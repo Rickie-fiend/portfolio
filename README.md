@@ -6,8 +6,8 @@
 |------|------|------|----------|----------|
 | [LayerEdge - Staking](https://audits.sherlock.xyz/contests/952)     |   [3](https://audits.sherlock.xyz/contests/952/leaderboard)   |   22.5.2025   |    Sherlock      | Staking |
 | [Summer.fi - Governance V2](https://audits.sherlock.xyz/contests/1176)    |   [5](https://audits.sherlock.xyz/contests/1176/leaderboard)   |   29.9.2025   |    Sherlock      | Governance |
-|  [Gamma Liquidity Management](https://codehawks.cyfrin.io/c/2025-02-gamma)    |   [10](https://codehawks.cyfrin.io/c/2025-02-gamma/results)   |   11.2.2025   |    Codehawks      | Leveraged Trading |
-|  [Lend](https://audits.sherlock.xyz/contests/908)    |   [17](https://audits.sherlock.xyz/contests/908/leaderboard)   |   27.5.2025   |     Sherlock     | Coss-chain Lending |
+|  [Monolith Stablecoin Factory](https://audits.sherlock.xyz/contests/1212)    |   [6](https://audits.sherlock.xyz/contests/1212/leaderboard)   |   8.12.2026   |    Sherlock      | Stable Coin |
+|    [Gamma Liquidity Management](https://codehawks.cyfrin.io/c/2025-02-gamma)   |  [10](https://codehawks.cyfrin.io/c/2025-02-gamma/results)    |  11.2.2025    |     Codehawks     | Leveraged Trading |
 |   [Plaze Finance](https://audits.sherlock.xyz/contests/682)   |   [17](https://audits.sherlock.xyz/contests/682/leaderboard)   |  14.1.2025    |     Sherlock     | Bonds and Leverage |
 
 ---
@@ -20,7 +20,7 @@
 |    [LayerEdge - Staking](https://audits.sherlock.xyz/contests/952/voting/287)     |     High     |      Code Error      | Attacker Hoards Higher APY Positions |
 |    [Plaze Finance](https://github.com/sherlock-audit/2024-12-plaza-finance-judging/issues/745)     |    High      |      Code Error      | Oracle Returns Price Scaled By 2**96 |
 |    [Lend](https://audits.sherlock.xyz/contests/908/voting/793)     |     High     |      Code Error      | Unlimited Borrows/Impossible Liquidations and Repayments |
-|    [Notional Exponent](https://audits.sherlock.xyz/contests/1001/voting/596)     |    Medium      |      Integration Issue      | Users Unable to Migrate Positions From Morpho |
+|    [Monolith Stablecoin Factory](https://audits.sherlock.xyz/contests/1212/voting/1057)    |    High      |      Code Error      | DOS the contract via share inflation |
 
 ### Contact For Audits
 
